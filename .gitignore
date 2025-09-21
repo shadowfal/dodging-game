@@ -1,0 +1,17 @@
+﻿# Godot 4 specific
+.import/
+.export/
+.export_presets.cfg
+.godot/
+*.translation
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# User-specific
+*.tmp
+*.log
+*.bak
+*.lnk
